@@ -112,3 +112,7 @@ python record_model.py ppo_fixed       # writes videos/ppo_fixed-episode-0.mp4
 - No hyperparameter tuning was done; PPO defaults are used throughout.
 - `ppo_lander` was trained but not evaluated into a log file, so it is not in the results
   table.
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
